@@ -1,8 +1,5 @@
 %define _disable_ld_no_undefined 1
 
-%define py3verflags %(python3 -c "import sysconfig; print(sysconfig.get_config_var('SOABI'))")
-%define py2verflags -python2.7
-
 Summary:	The PySide project provides LGPL-licensed Python bindings for Qt5
 Name:		pyside2-tools
 Version:	5.12.0
@@ -17,8 +14,6 @@ BuildRequires:	qmake5
 BuildRequires:	pkgconfig(Qt5Core)
 BuildRequires:	pkgconfig(Qt5Widgets)
 BuildRequires:	pkgconfig(Qt5Xml)
-BuildRequires:	pkgconfig(python2)
-BuildRequires:	python2-setuptools
 BuildRequires:	pkgconfig(python3)
 BuildRequires:  python-setuptools 
 BuildRequires:	python-sphinx
